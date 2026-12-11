@@ -40,9 +40,8 @@ SUPPORTED_EXTENSIONS = {".pdf", ".doc", ".docx"}
 
 
 # spaCy models
-SPACY_MODEL_PRIMARY = "en_core_web_md"
+SPACY_MODEL_PRIMARY = "en_core_web_sm"
 SPACY_MODEL_SECONDARY = "en_core_web_sm"
-
 
 # Sentence Transformer
 SENTENCE_TRANSFORMER_MODEL = os.getenv(
