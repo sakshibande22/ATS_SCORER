@@ -1,0 +1,14 @@
+
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+.streamlit/secrets.toml
+.pytest_cache/

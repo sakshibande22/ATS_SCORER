@@ -1,0 +1,986 @@
+2026-12-11 14:08:19,003 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:08:19,003 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:09:51,191 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:09:51,192 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:18:01,040 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:18:01,040 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:18:01,925 - WARNING - en_core_web_md not found — falling back to "en_core_web_sm
+2026-12-11 14:30:46,136 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:30:46,136 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:30:49,310 - INFO - Loaded en_core_web_md
+2026-12-11 14:30:49,310 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:30:51,260 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:30:51,261 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:30:54,365 - INFO - Loaded en_core_web_md
+2026-12-11 14:30:54,366 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:30:56,291 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:30:56,292 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:30:59,805 - INFO - Loaded en_core_web_md
+2026-12-11 14:30:59,805 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:02,396 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:02,396 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:05,949 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:05,949 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:07,892 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:07,892 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:10,843 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:10,843 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:12,733 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:12,734 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:15,624 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:15,624 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:21,115 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:21,115 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:23,813 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:23,813 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:33,659 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:33,660 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:36,989 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:36,989 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:38,853 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:38,853 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:42,200 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:42,201 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:44,211 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:44,212 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:47,441 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:47,442 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:49,383 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:49,384 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:52,659 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:52,660 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:31:54,911 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:31:54,911 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:31:58,728 - INFO - Loaded en_core_web_md
+2026-12-11 14:31:58,728 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:32:00,785 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:32:00,785 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:32:04,283 - INFO - Loaded en_core_web_md
+2026-12-11 14:32:04,283 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:32:06,771 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:32:06,772 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:45:55,184 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:45:55,185 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:45:58,460 - INFO - Loaded en_core_web_md
+2026-12-11 14:45:58,460 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:46:00,418 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:46:00,418 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:46:03,446 - INFO - Loaded en_core_web_md
+2026-12-11 14:46:03,446 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:53:49,334 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 14:53:49,335 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 14:54:08,566 - INFO - Loaded en_core_web_md
+2026-12-11 14:54:08,567 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 14:55:32,700 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 14:55:32,701 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:02:10,566 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:02:10,567 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:02:15,908 - INFO - Loaded en_core_web_md
+2026-12-11 15:02:15,908 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:02:25,408 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:02:25,408 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:07:31,104 - INFO - shutting down the api!!
+2026-12-11 15:07:35,286 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:07:35,286 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:07:41,167 - INFO - Loaded en_core_web_md
+2026-12-11 15:07:41,167 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:07:51,285 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:07:51,285 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:12:59,116 - INFO - shutting down the api!!
+2026-12-11 15:13:02,998 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:13:03,000 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:13:18,361 - INFO - Loaded en_core_web_md
+2026-12-11 15:13:18,361 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:13:28,287 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:13:28,287 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:13:28,395 - INFO - shutting down the api!!
+2026-12-11 15:13:32,257 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:13:32,257 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:13:39,232 - INFO - Loaded en_core_web_md
+2026-12-11 15:13:39,232 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:13:53,743 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:13:53,743 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:13:53,863 - INFO - shutting down the api!!
+2026-12-11 15:13:58,638 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:13:58,639 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:14:04,858 - INFO - Loaded en_core_web_md
+2026-12-11 15:14:04,858 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:14:21,086 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:14:21,087 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:15:33,426 - INFO - shutting down the api!!
+2026-12-11 15:15:37,064 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:15:37,065 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:15:44,050 - INFO - Loaded en_core_web_md
+2026-12-11 15:15:44,051 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:16:00,808 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:16:00,809 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:16:05,601 - INFO - shutting down the api!!
+2026-12-11 15:16:10,289 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:16:10,290 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:16:20,159 - INFO - Loaded en_core_web_md
+2026-12-11 15:16:20,159 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:16:31,124 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:16:31,125 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:29:11,453 - INFO - shutting down the api!!
+2026-12-11 15:29:17,788 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:29:17,789 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:29:31,451 - INFO - Loaded en_core_web_md
+2026-12-11 15:29:31,451 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:29:49,285 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:29:49,286 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:31:17,278 - INFO - shutting down the api!!
+2026-12-11 15:31:21,138 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:31:21,138 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:31:30,033 - INFO - Loaded en_core_web_md
+2026-12-11 15:31:30,033 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:31:48,857 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:31:48,857 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:34:13,109 - INFO - shutting down the api!!
+2026-12-11 15:34:19,144 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:34:19,144 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:34:24,625 - INFO - Loaded en_core_web_md
+2026-12-11 15:34:24,626 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:34:33,982 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:34:33,982 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:36:55,575 - INFO - shutting down the api!!
+2026-12-11 15:36:59,496 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:36:59,496 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:37:06,412 - INFO - Loaded en_core_web_md
+2026-12-11 15:37:06,412 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:37:19,057 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:37:19,058 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:37:19,167 - INFO - shutting down the api!!
+2026-12-11 15:37:24,596 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:37:24,596 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:37:35,618 - INFO - Loaded en_core_web_md
+2026-12-11 15:37:35,618 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:37:55,102 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:37:55,102 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:37:55,206 - INFO - shutting down the api!!
+2026-12-11 15:38:01,037 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:38:01,038 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:38:09,902 - INFO - Loaded en_core_web_md
+2026-12-11 15:38:09,902 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:38:19,062 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:38:19,063 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:39:31,663 - INFO - shutting down the api!!
+2026-12-11 15:39:36,350 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:39:36,350 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:39:43,039 - INFO - Loaded en_core_web_md
+2026-12-11 15:39:43,039 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:39:54,244 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:39:54,244 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:40:21,956 - INFO - shutting down the api!!
+2026-12-11 15:40:25,845 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:40:25,845 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:40:32,201 - INFO - Loaded en_core_web_md
+2026-12-11 15:40:32,201 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:40:53,296 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:40:53,296 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:40:53,408 - INFO - shutting down the api!!
+2026-12-11 15:40:59,273 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:40:59,274 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:41:12,102 - INFO - Loaded en_core_web_md
+2026-12-11 15:41:12,103 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:41:44,958 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:41:44,959 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:42:13,279 - INFO - shutting down the api!!
+2026-12-11 15:42:20,171 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:42:20,172 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:42:34,448 - INFO - Loaded en_core_web_md
+2026-12-11 15:42:34,448 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:42:55,313 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:42:55,314 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:42:55,418 - INFO - shutting down the api!!
+2026-12-11 15:42:59,499 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:42:59,500 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:43:05,930 - INFO - Loaded en_core_web_md
+2026-12-11 15:43:05,930 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:43:19,486 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:43:19,486 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:43:19,591 - INFO - shutting down the api!!
+2026-12-11 15:43:23,606 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:43:23,607 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:43:32,225 - INFO - Loaded en_core_web_md
+2026-12-11 15:43:32,225 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:43:52,048 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:43:52,048 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:43:52,165 - INFO - shutting down the api!!
+2026-12-11 15:43:58,809 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:43:58,809 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:44:07,656 - INFO - Loaded en_core_web_md
+2026-12-11 15:44:07,657 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:44:21,895 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:44:21,896 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:44:22,002 - INFO - shutting down the api!!
+2026-12-11 15:44:25,909 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:44:25,909 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:44:31,714 - INFO - Loaded en_core_web_md
+2026-12-11 15:44:31,714 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:44:43,834 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:44:43,834 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:44:47,867 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:44:47,867 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:44:54,195 - INFO - Loaded en_core_web_md
+2026-12-11 15:44:54,195 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:45:08,792 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:45:08,792 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:45:15,425 - INFO - Loaded en_core_web_md
+2026-12-11 15:45:15,425 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:45:29,261 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:45:29,262 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:45:29,369 - INFO - shutting down the api!!
+2026-12-11 15:45:35,446 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:45:35,447 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:45:47,269 - INFO - Loaded en_core_web_md
+2026-12-11 15:45:47,269 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:46:12,358 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:46:12,360 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:46:12,472 - INFO - shutting down the api!!
+2026-12-11 15:46:17,273 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:46:17,274 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:46:23,769 - INFO - Loaded en_core_web_md
+2026-12-11 15:46:23,769 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:46:47,309 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:46:47,310 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:46:47,417 - INFO - shutting down the api!!
+2026-12-11 15:46:53,862 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:46:53,863 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:47:05,876 - INFO - Loaded en_core_web_md
+2026-12-11 15:47:05,877 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:47:26,855 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:47:26,856 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:47:26,960 - INFO - shutting down the api!!
+2026-12-11 15:47:32,973 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:47:32,973 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:47:44,695 - INFO - Loaded en_core_web_md
+2026-12-11 15:47:44,695 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:48:06,336 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:48:06,336 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:48:06,443 - INFO - shutting down the api!!
+2026-12-11 15:48:13,617 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:48:13,617 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:48:25,495 - INFO - Loaded en_core_web_md
+2026-12-11 15:48:25,495 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:48:46,884 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:48:46,885 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:48:47,001 - INFO - shutting down the api!!
+2026-12-11 15:48:53,561 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:48:53,562 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:49:06,304 - INFO - Loaded en_core_web_md
+2026-12-11 15:49:06,304 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:49:29,934 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:49:29,935 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:49:30,048 - INFO - shutting down the api!!
+2026-12-11 15:49:36,012 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:49:36,013 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:49:48,411 - INFO - Loaded en_core_web_md
+2026-12-11 15:49:48,412 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:50:12,772 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:50:12,773 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:50:12,889 - INFO - shutting down the api!!
+2026-12-11 15:50:19,620 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:50:19,621 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:50:31,920 - INFO - Loaded en_core_web_md
+2026-12-11 15:50:31,921 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:50:56,292 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:50:56,292 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:50:56,405 - INFO - shutting down the api!!
+2026-12-11 15:51:02,435 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:51:02,437 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:51:14,211 - INFO - Loaded en_core_web_md
+2026-12-11 15:51:14,212 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:51:37,445 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:51:37,446 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:51:37,561 - INFO - shutting down the api!!
+2026-12-11 15:51:44,338 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:51:44,339 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:51:57,539 - INFO - Loaded en_core_web_md
+2026-12-11 15:51:57,540 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:52:21,164 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:52:21,165 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:52:21,273 - INFO - shutting down the api!!
+2026-12-11 15:52:28,127 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:52:28,128 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:52:41,175 - INFO - Loaded en_core_web_md
+2026-12-11 15:52:41,175 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:53:06,038 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:53:06,038 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:53:06,148 - INFO - shutting down the api!!
+2026-12-11 15:53:13,341 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:53:13,341 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:53:26,365 - INFO - Loaded en_core_web_md
+2026-12-11 15:53:26,366 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:53:49,815 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:53:49,816 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:53:49,926 - INFO - shutting down the api!!
+2026-12-11 15:53:55,892 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:53:55,892 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:54:07,377 - INFO - Loaded en_core_web_md
+2026-12-11 15:54:07,377 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:54:30,085 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:54:30,085 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:54:30,193 - INFO - shutting down the api!!
+2026-12-11 15:54:41,573 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:54:41,574 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:54:53,748 - INFO - Loaded en_core_web_md
+2026-12-11 15:54:53,749 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:55:15,292 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:55:15,293 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:55:15,407 - INFO - shutting down the api!!
+2026-12-11 15:55:22,416 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:55:22,416 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:55:34,674 - INFO - Loaded en_core_web_md
+2026-12-11 15:55:34,675 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:55:51,405 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:55:51,405 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:55:51,520 - INFO - shutting down the api!!
+2026-12-11 15:55:55,589 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:55:55,590 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:56:01,973 - INFO - Loaded en_core_web_md
+2026-12-11 15:56:01,973 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:56:16,082 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:56:16,083 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:56:20,211 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:56:20,212 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:56:28,992 - INFO - Loaded en_core_web_md
+2026-12-11 15:56:28,993 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:56:54,967 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:56:54,967 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:58:18,666 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:58:18,666 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:58:25,113 - INFO - Loaded en_core_web_md
+2026-12-11 15:58:25,113 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:58:44,024 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:58:44,024 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:58:44,137 - INFO - shutting down the api!!
+2026-12-11 15:58:53,343 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:58:53,344 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:59:05,382 - INFO - Loaded en_core_web_md
+2026-12-11 15:59:05,383 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 15:59:25,238 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 15:59:25,238 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 15:59:25,342 - INFO - shutting down the api!!
+2026-12-11 15:59:28,369 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 15:59:28,369 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 15:59:40,380 - INFO - Loaded en_core_web_md
+2026-12-11 15:59:40,381 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:00:01,746 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:00:01,747 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:00:01,863 - INFO - shutting down the api!!
+2026-12-11 16:00:08,828 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:00:08,828 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:00:21,456 - INFO - Loaded en_core_web_md
+2026-12-11 16:00:21,457 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:00:45,983 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:00:45,984 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:00:46,103 - INFO - shutting down the api!!
+2026-12-11 16:00:52,985 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:00:52,986 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:01:06,259 - INFO - Loaded en_core_web_md
+2026-12-11 16:01:06,260 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:01:26,959 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:01:26,960 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:01:27,072 - INFO - shutting down the api!!
+2026-12-11 16:01:34,936 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:01:34,937 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:01:47,780 - INFO - Loaded en_core_web_md
+2026-12-11 16:01:47,780 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:02:11,478 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:02:11,479 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:02:11,584 - INFO - shutting down the api!!
+2026-12-11 16:02:17,940 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:02:17,941 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:02:31,281 - INFO - Loaded en_core_web_md
+2026-12-11 16:02:31,281 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:02:51,416 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:02:51,417 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:02:51,526 - INFO - shutting down the api!!
+2026-12-11 16:02:58,298 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:02:58,299 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:03:10,836 - INFO - Loaded en_core_web_md
+2026-12-11 16:03:10,837 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:03:32,488 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:03:32,488 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:03:32,608 - INFO - shutting down the api!!
+2026-12-11 16:03:39,988 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:03:39,988 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:03:52,365 - INFO - Loaded en_core_web_md
+2026-12-11 16:03:52,365 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:04:12,035 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:04:12,036 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:04:12,140 - INFO - shutting down the api!!
+2026-12-11 16:04:18,633 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:04:18,634 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:04:31,192 - INFO - Loaded en_core_web_md
+2026-12-11 16:04:31,193 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:04:51,461 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:04:51,461 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:04:51,576 - INFO - shutting down the api!!
+2026-12-11 16:04:58,126 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:04:58,127 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:05:10,128 - INFO - Loaded en_core_web_md
+2026-12-11 16:05:10,128 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:05:30,227 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:05:30,227 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:05:30,333 - INFO - shutting down the api!!
+2026-12-11 16:05:36,311 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:05:36,330 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:05:49,029 - INFO - Loaded en_core_web_md
+2026-12-11 16:05:49,030 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:06:08,733 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:06:08,733 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:06:08,847 - INFO - shutting down the api!!
+2026-12-11 16:06:15,890 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:06:15,891 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:06:28,175 - INFO - Loaded en_core_web_md
+2026-12-11 16:06:28,176 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:06:48,113 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:06:48,113 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:06:48,221 - INFO - shutting down the api!!
+2026-12-11 16:06:54,575 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:06:54,576 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:07:07,467 - INFO - Loaded en_core_web_md
+2026-12-11 16:07:07,467 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:07:27,942 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:07:27,943 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:07:28,052 - INFO - shutting down the api!!
+2026-12-11 16:07:34,156 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:07:34,157 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:07:46,327 - INFO - Loaded en_core_web_md
+2026-12-11 16:07:46,327 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:08:07,111 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:08:07,112 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:08:07,229 - INFO - shutting down the api!!
+2026-12-11 16:08:14,392 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:08:14,392 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:08:27,590 - INFO - Loaded en_core_web_md
+2026-12-11 16:08:27,590 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:08:49,205 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:08:49,206 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:08:49,315 - INFO - shutting down the api!!
+2026-12-11 16:08:58,419 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:08:58,420 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:09:10,403 - INFO - Loaded en_core_web_md
+2026-12-11 16:09:10,403 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:09:30,130 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:09:30,130 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:09:30,245 - INFO - shutting down the api!!
+2026-12-11 16:09:36,752 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:09:36,752 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:09:48,891 - INFO - Loaded en_core_web_md
+2026-12-11 16:09:48,891 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:10:09,748 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:10:09,748 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:10:09,854 - INFO - shutting down the api!!
+2026-12-11 16:10:16,102 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:10:16,102 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:10:28,723 - INFO - Loaded en_core_web_md
+2026-12-11 16:10:28,725 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:10:49,182 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:10:49,182 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:10:49,292 - INFO - shutting down the api!!
+2026-12-11 16:10:55,793 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:10:55,794 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:11:08,036 - INFO - Loaded en_core_web_md
+2026-12-11 16:11:08,036 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:11:20,602 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:11:20,602 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:11:20,706 - INFO - shutting down the api!!
+2026-12-11 16:11:38,198 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:11:38,199 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:11:44,421 - INFO - Loaded en_core_web_md
+2026-12-11 16:11:44,421 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:11:54,506 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:11:54,506 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:11:54,619 - INFO - shutting down the api!!
+2026-12-11 16:11:58,460 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:11:58,460 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:12:04,721 - INFO - Loaded en_core_web_md
+2026-12-11 16:12:04,722 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:12:14,642 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:12:14,642 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:12:14,753 - INFO - shutting down the api!!
+2026-12-11 16:12:18,644 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:12:18,644 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:12:24,646 - INFO - Loaded en_core_web_md
+2026-12-11 16:12:24,647 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:12:35,043 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:12:35,044 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:12:35,150 - INFO - shutting down the api!!
+2026-12-11 16:12:40,301 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:12:40,302 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:12:52,373 - INFO - Loaded en_core_web_md
+2026-12-11 16:12:52,374 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:13:11,626 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:13:11,627 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:13:11,734 - INFO - shutting down the api!!
+2026-12-11 16:13:21,773 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:13:21,774 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:13:33,806 - INFO - Loaded en_core_web_md
+2026-12-11 16:13:33,806 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:13:53,328 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:13:53,328 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:13:53,447 - INFO - shutting down the api!!
+2026-12-11 16:14:04,135 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:14:04,136 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:14:15,723 - INFO - Loaded en_core_web_md
+2026-12-11 16:14:15,724 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:14:29,888 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:14:29,889 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:14:29,996 - INFO - shutting down the api!!
+2026-12-11 16:14:34,208 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:14:34,209 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:14:40,797 - INFO - Loaded en_core_web_md
+2026-12-11 16:14:40,797 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:14:51,371 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:14:51,371 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:14:51,480 - INFO - shutting down the api!!
+2026-12-11 16:14:55,575 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:14:55,575 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:15:02,690 - INFO - Loaded en_core_web_md
+2026-12-11 16:15:02,690 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:15:17,645 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:15:17,645 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:15:17,752 - INFO - shutting down the api!!
+2026-12-11 16:15:23,904 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:15:23,905 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:15:36,699 - INFO - Loaded en_core_web_md
+2026-12-11 16:15:36,700 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:15:57,138 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:15:57,139 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:15:57,252 - INFO - shutting down the api!!
+2026-12-11 16:16:03,995 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:16:03,995 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:16:16,008 - INFO - Loaded en_core_web_md
+2026-12-11 16:16:16,009 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:16:27,720 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:16:27,720 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:16:27,838 - INFO - shutting down the api!!
+2026-12-11 16:16:33,863 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:16:33,864 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:16:46,469 - INFO - Loaded en_core_web_md
+2026-12-11 16:16:46,470 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:17:06,871 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:17:06,872 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:17:06,985 - INFO - shutting down the api!!
+2026-12-11 16:17:13,981 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:17:13,981 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:17:39,009 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:17:39,009 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:17:45,920 - INFO - Loaded en_core_web_md
+2026-12-11 16:17:45,921 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:17:56,746 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:17:56,746 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:17:56,849 - INFO - shutting down the api!!
+2026-12-11 16:18:06,092 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:18:06,092 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:18:12,179 - INFO - Loaded en_core_web_md
+2026-12-11 16:18:12,179 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:18:26,031 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:18:26,032 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:18:26,145 - INFO - shutting down the api!!
+2026-12-11 16:18:32,050 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:18:32,051 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:18:44,003 - INFO - Loaded en_core_web_md
+2026-12-11 16:18:44,004 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:19:04,028 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:19:04,028 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:19:04,138 - INFO - shutting down the api!!
+2026-12-11 16:19:09,630 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:19:09,631 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:19:21,660 - INFO - Loaded en_core_web_md
+2026-12-11 16:19:21,660 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:19:32,551 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:19:32,551 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:19:32,664 - INFO - shutting down the api!!
+2026-12-11 16:19:36,732 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:19:36,733 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:19:48,733 - INFO - Loaded en_core_web_md
+2026-12-11 16:19:48,734 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:20:08,071 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:20:08,072 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:20:08,180 - INFO - shutting down the api!!
+2026-12-11 16:20:14,484 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:20:14,485 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:20:27,169 - INFO - Loaded en_core_web_md
+2026-12-11 16:20:27,169 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:20:46,358 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:20:46,358 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:20:46,472 - INFO - shutting down the api!!
+2026-12-11 16:20:52,881 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:20:52,882 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:21:05,409 - INFO - Loaded en_core_web_md
+2026-12-11 16:21:05,409 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:21:17,091 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:21:17,092 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:21:17,207 - INFO - shutting down the api!!
+2026-12-11 16:21:21,221 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:21:21,222 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:21:27,754 - INFO - Loaded en_core_web_md
+2026-12-11 16:21:27,754 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:21:38,481 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:21:38,481 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:21:38,592 - INFO - shutting down the api!!
+2026-12-11 16:21:45,142 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:21:45,143 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:21:56,976 - INFO - Loaded en_core_web_md
+2026-12-11 16:21:56,976 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:22:12,487 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:22:12,487 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:22:12,591 - INFO - shutting down the api!!
+2026-12-11 16:22:22,769 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:22:22,769 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:22:33,365 - INFO - Loaded en_core_web_md
+2026-12-11 16:22:33,365 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:22:45,963 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:22:45,963 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:23:01,819 - WARNING - JWT verification failed: Fail to fetch data from the url, err: "HTTP Error 401: Unauthorized"
+2026-12-11 16:23:21,980 - WARNING - JWT verification failed: Fail to fetch data from the url, err: "HTTP Error 401: Unauthorized"
+2026-12-11 16:36:16,197 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:36:16,197 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:36:27,383 - INFO - Loaded en_core_web_md
+2026-12-11 16:36:27,384 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:36:38,967 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:36:38,967 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:37:50,589 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:37:50,998 - WARNING - JWT verification failed: Fail to fetch data from the url, err: "HTTP Error 401: Unauthorized"
+2026-12-11 16:39:05,112 - INFO - shutting down the api!!
+2026-12-11 16:39:10,364 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:39:10,364 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:39:19,316 - INFO - Loaded en_core_web_md
+2026-12-11 16:39:19,316 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:39:27,710 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:39:27,710 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:39:33,741 - INFO - Loaded en_core_web_md
+2026-12-11 16:39:33,741 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:39:44,094 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:39:44,094 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:40:50,782 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:40:50,783 - WARNING - JWT key ID present: True
+2026-12-11 16:40:50,784 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:40:51,207 - WARNING - JWT verification failed: Fail to fetch data from the url, err: "HTTP Error 401: Unauthorized"
+2026-12-11 16:44:53,296 - INFO - shutting down the api!!
+2026-12-11 16:45:01,433 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:45:01,434 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:45:07,823 - INFO - Loaded en_core_web_md
+2026-12-11 16:45:07,823 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:45:18,911 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:45:18,911 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:46:04,735 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:46:04,736 - WARNING - JWT key ID present: True
+2026-12-11 16:46:04,737 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:46:06,467 - ERROR - File parsing failed: No module named 'magic'
+2026-12-11 16:46:24,867 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:46:24,869 - WARNING - JWT key ID present: True
+2026-12-11 16:46:24,870 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:46:24,878 - ERROR - File parsing failed: No module named 'magic'
+2026-12-11 16:48:01,187 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:48:01,187 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:48:07,557 - INFO - Loaded en_core_web_md
+2026-12-11 16:48:07,557 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:48:20,116 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:48:20,116 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:49:06,679 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:49:06,682 - WARNING - JWT key ID present: True
+2026-12-11 16:49:06,684 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:49:07,029 - ERROR - File parsing failed: No module named 'pdfplumber'
+2026-12-11 16:49:34,769 - INFO - shutting down the api!!
+2026-12-11 16:50:17,792 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:50:17,792 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:50:23,546 - INFO - Loaded en_core_web_md
+2026-12-11 16:50:23,546 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:50:36,101 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:50:36,102 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:51:24,288 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:51:24,289 - WARNING - JWT key ID present: True
+2026-12-11 16:51:24,290 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:51:24,982 - ERROR - File parsing failed: No module named 'docx'
+2026-12-11 16:51:47,816 - INFO - shutting down the api!!
+2026-12-11 16:52:02,632 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:52:02,633 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:52:08,889 - INFO - Loaded en_core_web_md
+2026-12-11 16:52:08,889 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:52:19,827 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:52:19,827 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:52:59,849 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:52:59,850 - WARNING - JWT key ID present: True
+2026-12-11 16:52:59,851 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:53:02,024 - ERROR - File parsing failed: No module named 'PyPDF2'
+2026-12-11 16:53:31,080 - INFO - shutting down the api!!
+2026-12-11 16:53:42,970 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 16:53:42,971 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 16:53:48,995 - INFO - Loaded en_core_web_md
+2026-12-11 16:53:48,995 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 16:53:59,051 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 16:53:59,051 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 16:54:50,684 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 16:54:50,684 - WARNING - JWT key ID present: True
+2026-12-11 16:54:50,685 - INFO - JWT signing algorithm received: ES256
+2026-12-11 16:54:51,916 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 16:54:52,159 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 16:54:52,159 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 16:54:52,170 - ERROR - Full analysis pipeline failed: No module named 'backend.services.groq_parser'
+2026-12-11 16:56:12,399 - INFO - shutting down the api!!
+2026-12-11 17:04:12,930 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:04:12,930 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:04:19,707 - INFO - Loaded en_core_web_md
+2026-12-11 17:04:19,707 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:04:30,340 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:04:30,340 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:05:10,038 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:05:10,039 - WARNING - JWT key ID present: True
+2026-12-11 17:05:10,041 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:05:11,317 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:05:11,559 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:05:11,559 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:05:11,947 - ERROR - Full analysis pipeline failed: No module named 'rapidfuzz'
+2026-12-11 17:05:40,308 - INFO - shutting down the api!!
+2026-12-11 17:05:59,033 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:05:59,033 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:06:05,400 - INFO - Loaded en_core_web_md
+2026-12-11 17:06:05,401 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:06:15,873 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:06:15,873 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:06:16,096 - INFO - shutting down the api!!
+2026-12-11 17:06:19,613 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:06:19,613 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:06:27,649 - INFO - Loaded en_core_web_md
+2026-12-11 17:06:27,649 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:06:37,553 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:06:37,554 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:07:29,355 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:07:29,355 - WARNING - JWT key ID present: True
+2026-12-11 17:07:29,356 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:07:30,549 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:07:30,760 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:07:30,760 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:07:32,689 - ERROR - Full analysis pipeline failed: invalid syntax (feedback_engine.py, line 1)
+2026-12-11 17:08:49,430 - INFO - shutting down the api!!
+2026-12-11 17:08:52,329 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:08:52,329 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:08:56,025 - INFO - Loaded en_core_web_md
+2026-12-11 17:08:56,025 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:09:03,063 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:09:03,064 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:09:03,179 - INFO - shutting down the api!!
+2026-12-11 17:09:08,510 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:09:08,510 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:09:11,369 - INFO - Loaded en_core_web_md
+2026-12-11 17:09:11,369 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:09:17,974 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:09:17,974 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:09:18,080 - INFO - shutting down the api!!
+2026-12-11 17:09:21,364 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:09:21,365 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:09:28,094 - INFO - Loaded en_core_web_md
+2026-12-11 17:09:28,094 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:09:34,434 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:09:34,435 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:09:34,543 - INFO - shutting down the api!!
+2026-12-11 17:09:36,068 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:09:36,069 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:09:39,507 - INFO - Loaded en_core_web_md
+2026-12-11 17:09:39,507 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:09:44,341 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:09:44,341 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:09:44,357 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:09:44,358 - WARNING - JWT key ID present: True
+2026-12-11 17:09:44,358 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:09:45,435 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:09:45,474 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:09:45,475 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:09:45,977 - ERROR - Full analysis pipeline failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-11 17:10:35,344 - INFO - shutting down the api!!
+2026-12-11 17:10:36,967 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:10:36,968 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:10:43,505 - INFO - Loaded en_core_web_md
+2026-12-11 17:10:43,506 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:10:47,877 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:10:47,877 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:10:47,989 - INFO - shutting down the api!!
+2026-12-11 17:10:49,418 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:10:49,419 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:10:51,500 - INFO - Loaded en_core_web_md
+2026-12-11 17:10:51,501 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:10:55,599 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:10:55,599 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:11:04,247 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:11:04,248 - WARNING - JWT key ID present: True
+2026-12-11 17:11:04,249 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:11:05,406 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:11:05,542 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:11:05,543 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:11:06,255 - ERROR - Full analysis pipeline failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-11 17:11:40,741 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:11:40,743 - WARNING - JWT key ID present: True
+2026-12-11 17:11:40,743 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:11:40,746 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:11:40,891 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:11:40,891 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:11:41,396 - ERROR - Full analysis pipeline failed: Error code: 404 - {'error': {'message': 'The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'code': 'model_not_found'}}
+2026-12-11 17:12:20,451 - INFO - shutting down the api!!
+2026-12-11 17:12:22,066 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:12:22,067 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:12:24,300 - INFO - Loaded en_core_web_md
+2026-12-11 17:12:24,300 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:12:28,844 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:12:28,844 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:12:28,952 - INFO - shutting down the api!!
+2026-12-11 17:12:30,395 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:12:30,395 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:12:32,466 - INFO - Loaded en_core_web_md
+2026-12-11 17:12:32,466 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:12:36,773 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:12:36,773 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:14:12,113 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:14:12,115 - WARNING - JWT key ID present: True
+2026-12-11 17:14:12,116 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:14:13,537 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:14:13,691 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:14:13,692 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:14:19,639 - INFO - Groq parsed summary: '(cid:127) Motivated Computer Engineering graduate with strong knowledge of Java, Data Structures and'
+2026-12-11 17:14:19,640 - INFO - Groq parsed skills count: 27
+2026-12-11 17:14:19,641 - INFO - Groq parsed experience count: 1
+2026-12-11 17:14:24,066 - ERROR - Failed to save analysis to Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 17:14:52,731 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:14:52,732 - WARNING - JWT key ID present: True
+2026-12-11 17:14:52,733 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:14:52,832 - ERROR - Failed to generate PDF: WeasyPrint is not installed. PDF generation unavailable.
+2026-12-11 17:15:24,526 - INFO - shutting down the api!!
+2026-12-11 17:16:27,086 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:16:27,086 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:16:29,422 - INFO - Loaded en_core_web_md
+2026-12-11 17:16:29,422 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:16:34,787 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:16:34,787 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:17:52,820 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:17:52,821 - WARNING - JWT key ID present: True
+2026-12-11 17:17:52,821 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:17:54,139 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:17:54,290 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:17:54,291 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:18:00,251 - INFO - Groq parsed summary: '(cid:127) Motivated Computer Engineering graduate with strong knowledge of Java, Data Structures and'
+2026-12-11 17:18:00,253 - INFO - Groq parsed skills count: 25
+2026-12-11 17:18:00,254 - INFO - Groq parsed experience count: 1
+2026-12-11 17:18:04,388 - ERROR - Failed to save analysis to Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 17:18:57,317 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:18:57,317 - WARNING - JWT key ID present: True
+2026-12-11 17:18:57,317 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:19:07,216 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:19:07,217 - WARNING - JWT key ID present: True
+2026-12-11 17:19:07,217 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:20:18,429 - INFO - shutting down the api!!
+2026-12-11 17:27:56,900 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:27:56,900 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:27:59,233 - INFO - Loaded en_core_web_md
+2026-12-11 17:27:59,233 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:28:07,239 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:28:07,239 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:29:28,155 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:29:28,155 - WARNING - JWT key ID present: True
+2026-12-11 17:29:28,156 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:29:29,281 - INFO - parse_Resume_file: parsing file :sample_ats_resume.pdf
+2026-12-11 17:29:29,442 - INFO - parse_resume_file: Extracted 2671 chars from sample_ats_resume.pdf
+2026-12-11 17:29:29,444 - INFO - Parsed 'sample_ats_resume.pdf': 2671 chars extracted
+2026-12-11 17:29:35,175 - INFO - Groq parsed summary: '(cid:127) Motivated Computer Engineering graduate with strong knowledge of Java, Data Structures and'
+2026-12-11 17:29:35,176 - INFO - Groq parsed skills count: 27
+2026-12-11 17:29:35,177 - INFO - Groq parsed experience count: 1
+2026-12-11 17:29:39,643 - ERROR - Failed to save analysis to Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 17:29:49,853 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:29:49,854 - WARNING - JWT key ID present: True
+2026-12-11 17:29:49,854 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:30:17,796 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:30:17,797 - WARNING - JWT key ID present: True
+2026-12-11 17:30:17,798 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:30:18,681 - ERROR - Failed to fetch history from Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses?user_id=eq.e7df5d49-cebf-45f0-b501-8c5d7ef96223&order=created_at.desc'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 17:31:40,880 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:31:40,882 - WARNING - JWT key ID present: True
+2026-12-11 17:31:40,883 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:31:40,886 - INFO - parse_Resume_file: parsing file :Sample_ATS_Resume_Aarav_Sharma.docx
+2026-12-11 17:31:40,894 - WARNING - parse_resume_file: valiudation failed for file Sample_ATS_Resume_Aarav_Sharma.docx
+2026-12-11 17:31:40,895 - ERROR - File parsing failed: Unsupported file type: application/octet-stream. Please upload one of: APPLICATION/PDF, APPLICATION/MSWORD, APPLICATION/VND.OPENXMLFORMATS-OFFICEDOCUMENT.WORDPROCESSINGML.DOCUMENT.
+2026-12-11 17:34:39,172 - INFO - shutting down the api!!
+2026-12-11 17:34:41,149 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:34:41,149 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:34:47,489 - INFO - Loaded en_core_web_md
+2026-12-11 17:34:47,489 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:34:51,819 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:34:51,819 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:34:51,934 - INFO - shutting down the api!!
+2026-12-11 17:34:53,383 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:34:53,383 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:34:55,540 - INFO - Loaded en_core_web_md
+2026-12-11 17:34:55,540 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:34:59,655 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:34:59,656 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:35:07,155 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:35:07,156 - WARNING - JWT key ID present: True
+2026-12-11 17:35:07,157 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:35:08,711 - INFO - parse_Resume_file: parsing file :Sample_ATS_Resume_Aarav_Sharma.docx
+2026-12-11 17:35:08,764 - INFO - resume_parser: Extracted 2565 chars from DOCX
+2026-12-11 17:35:08,765 - INFO - parse_resume_file: Extracted 2565 chars from Sample_ATS_Resume_Aarav_Sharma.docx
+2026-12-11 17:35:08,766 - INFO - Parsed 'Sample_ATS_Resume_Aarav_Sharma.docx': 2565 chars extracted
+2026-12-11 17:35:14,368 - INFO - Groq parsed summary: 'Motivated Computer Engineering graduate with a strong foundation in Java, Python, data structures, a'
+2026-12-11 17:35:14,369 - INFO - Groq parsed skills count: 28
+2026-12-11 17:35:14,369 - INFO - Groq parsed experience count: 0
+2026-12-11 17:35:16,420 - ERROR - Failed to save analysis to Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 17:37:12,647 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:37:12,648 - WARNING - JWT key ID present: True
+2026-12-11 17:37:12,649 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:37:12,652 - INFO - parse_Resume_file: parsing file :Sample_ATS_Resume_Aarav_Sharma.doc
+2026-12-11 17:37:12,653 - ERROR - File parsing failed: Legacy .doc format is not supported. Please convert your document to .docx or .pdf and try again. You can convert using Microsoft Word, Google Docs, or online tools.
+2026-12-11 17:37:41,292 - INFO - shutting down the api!!
+2026-12-11 17:40:30,025 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:40:30,025 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:40:32,249 - INFO - Loaded en_core_web_md
+2026-12-11 17:40:32,250 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:40:37,735 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:40:37,736 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:41:17,110 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:41:17,112 - WARNING - JWT key ID present: True
+2026-12-11 17:41:17,113 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:41:18,188 - INFO - parse_resume_file: Parsing file: Sample_ATS_Resume_Aarav_Sharma.doc
+2026-12-11 17:41:18,194 - INFO - resume_parser: Detected MIME type: application/msword, file type: doc
+2026-12-11 17:41:18,201 - ERROR - File parsing failed: Legacy DOC extraction requires Antiword. Install the Antiword executable and add it to PATH, then restart your backend.
+2026-12-11 17:41:51,394 - INFO - shutting down the api!!
+2026-12-11 17:43:57,391 - INFO - Starting ATS Resume Analyzer API...
+2026-12-11 17:43:57,392 - INFO - Loading spaCy NLP model: en_core_web_md
+2026-12-11 17:43:59,590 - INFO - Loaded en_core_web_md
+2026-12-11 17:43:59,590 - INFO - Loading SentenceTransformer: all-MiniLM-L6-v2
+2026-12-11 17:44:04,001 - INFO - Loaded all-MiniLM-L6-v2
+2026-12-11 17:44:04,001 - INFO - All models loaded. API is ready to serve requests.
+2026-12-11 17:44:41,574 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:44:41,575 - WARNING - JWT key ID present: True
+2026-12-11 17:44:41,575 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:44:42,614 - INFO - parse_resume_file: Parsing file: Sample_ATS_Resume_Aarav_Sharma.doc
+2026-12-11 17:44:42,619 - INFO - resume_parser: Detected MIME type: application/msword, file type: doc
+2026-12-11 17:44:42,641 - INFO - resume_parser: Extracted 2595 characters from DOC
+2026-12-11 17:44:42,642 - INFO - parse_resume_file: Extracted 2595 characters from Sample_ATS_Resume_Aarav_Sharma.doc
+2026-12-11 17:44:42,642 - INFO - Parsed 'Sample_ATS_Resume_Aarav_Sharma.doc': 2595 chars extracted
+2026-12-11 17:44:48,049 - INFO - Groq parsed summary: 'Motivated Computer Engineering graduate with a strong foundation in Java, Python, data structures, a'
+2026-12-11 17:44:48,049 - INFO - Groq parsed skills count: 24
+2026-12-11 17:44:48,050 - INFO - Groq parsed experience count: 0
+2026-12-11 17:44:51,592 - ERROR - Failed to save analysis to Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
+2026-12-11 17:44:59,156 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:44:59,156 - WARNING - JWT key ID present: True
+2026-12-11 17:44:59,157 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:48:37,263 - WARNING - JWT signing algorithm received: ES256
+2026-12-11 17:48:37,263 - WARNING - JWT key ID present: True
+2026-12-11 17:48:37,264 - INFO - JWT signing algorithm received: ES256
+2026-12-11 17:48:37,266 - INFO - parse_resume_file: Parsing file: Sample_ATS_Resume_Aarav_Sharma.doc
+2026-12-11 17:48:37,266 - INFO - resume_parser: Detected MIME type: application/msword, file type: doc
+2026-12-11 17:48:37,288 - INFO - resume_parser: Extracted 2595 characters from DOC
+2026-12-11 17:48:37,288 - INFO - parse_resume_file: Extracted 2595 characters from Sample_ATS_Resume_Aarav_Sharma.doc
+2026-12-11 17:48:37,288 - INFO - Parsed 'Sample_ATS_Resume_Aarav_Sharma.doc': 2595 chars extracted
+2026-12-11 17:48:42,394 - INFO - Groq parsed summary: 'Motivated Computer Engineering graduate with a strong foundation in Java, Python, data structures, a'
+2026-12-11 17:48:42,394 - INFO - Groq parsed skills count: 23
+2026-12-11 17:48:42,394 - INFO - Groq parsed experience count: 0
+2026-12-11 17:48:48,593 - ERROR - Failed to save analysis to Supabase: Client error '404 Not Found' for url 'https://xijxsviecgofuskomqxk.supabase.co/rest/v1/analyses'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404
