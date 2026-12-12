@@ -1,6 +1,10 @@
-import spacy
-from sentence_transformers import SentenceTransformer
-from typing import Dict, List, Optional
+from __future__ import annotations
+
+from typing import Dict, List, Optional, TYPE_CHECKING
+
+if TYPE_CHECKING:
+    import spacy
+    from sentence_transformers import SentenceTransformer
 from backend.models.schemas import IssueDetail
 from backend.services.groq_parser import parse_resume, parse_job_description
 from backend.services.jd_matcher import compare_resume_with_jd
