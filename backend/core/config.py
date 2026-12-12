@@ -20,9 +20,8 @@ APP_DESCRIPTION = "Analyse resumes against job description using NLP + ML"
 
 # Allowed frontend origins
 ALLOWED_ORIGINS = [
-    "https://appapppy-ktwxupi73vqhjzweksze9d.streamlit.app"
+    "https://atsscorer-iryxey7u46h9urxx22vyvh.streamlit.app"
 ]
-
 
 # File configuration
 MAX_FILE_SIZE_MB = 5
