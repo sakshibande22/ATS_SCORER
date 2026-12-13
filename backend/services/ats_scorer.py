@@ -2,13 +2,10 @@
 from __future__ import annotations
 
 import re
-import numpy as np
 
-from typing import Dict, List, Optional, Tuple, TYPE_CHECKING
+from typing import Dict, List, Optional, Tuple, Any
 
-if TYPE_CHECKING:
-    import spacy
-    from sentence_transformers import SentenceTransformer
+from rapidfuzz import fuzz
 
 from backend.utils.file_utils import log_warning
 from backend.utils.matching import fuzzy_match_keywords
