@@ -340,6 +340,7 @@ def _calc_skill_validation_score(validation_results: Dict) -> float:
     return min(15.0, max(0.0, validation_results.get('validation_score', 0.0)))
 
 #5. ATS COMPATIBILITY SCORE
+
 def _calc_ats_compatibility_score(
     text: str,
     location_results: Dict,
@@ -348,33 +349,53 @@ def _calc_ats_compatibility_score(
 
     score = 15.0
 
-    #dedeuction01
-    score -= location_results.get('penalty_applied', 0.0)
+    # Deduction 1: Location privacy
+    score -= location_results.get("penalty_applied", 0.0)
 
-    #deduction02
-    special_chars = len(re.findall(r'[│┤├┼┴┬╔╗╚╝═║╠╣╦╩╬]', text))
-    if special_chars > 20:    score -= 2.0
-    elif special_chars > 10:  score -= 1.0
+    # Deduction 2: Special characters
+    special_chars = len(
+        re.findall(r'[│┤├┼┴┬╔╗╚╝═║╠╣╦╩╬]', text)
+    )
 
-    exp_entries  = [e for e in parsed_resume.get('experience', []) if isinstance(e, dict)]
-    edu_entries  = [e for e in parsed_resume.get('education', [])  if isinstance(e, dict)]
-    skills_count = len(parsed_resume.get('skills', []))
+    if special_chars > 20:
+        score -= 2.0
+    elif special_chars > 10:
+        score -= 1.0
 
-    exp_desc_len = sum(len(e.get('description', '')) for e in exp_entries)
-   edu_desc_len = sum(
-    len(str(e.get("degree") or ""))
-    + len(str(e.get("institution") or ""))
-    for e in edu_entries
-) # Handle None to prevent string concatenation errors
+    exp_entries = [
+        e for e in parsed_resume.get("experience", [])
+        if isinstance(e, dict)
+    ]
 
-    #deduction03
+    edu_entries = [
+        e for e in parsed_resume.get("education", [])
+        if isinstance(e, dict)
+    ]
+
+    skills_count = len(parsed_resume.get("skills", []))
+
+    exp_desc_len = sum(
+        len(str(e.get("description") or ""))
+        for e in exp_entries
+    )
+
+    edu_desc_len = sum(
+        len(str(e.get("degree") or ""))
+        + len(str(e.get("institution") or ""))
+        for e in edu_entries
+    )
+
+    # Deduction 3: Short sections
     short_sections = sum([
         bool(exp_entries) and exp_desc_len < 20,
         bool(edu_entries) and edu_desc_len < 20,
-        bool(parsed_resume.get('skills')) and skills_count < 2,
+        bool(parsed_resume.get("skills")) and skills_count < 2,
     ])
-    if short_sections >= 2:    score -= 2.0
-    elif short_sections >= 1:  score -= 1.0
+
+    if short_sections >= 2:
+        score -= 2.0
+    elif short_sections >= 1:
+        score -= 1.0
 
     if exp_entries and skills_count > 5:
         score += 1.0
