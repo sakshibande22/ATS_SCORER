@@ -148,6 +148,7 @@ async def analyze_resume(
     try:
         response = AnalysisResponse(
             ats_score=result["ats_score"],
+            ATS_score=result["ats_score"],
             component_scores=ComponentScores(
                 **result["component_scores"]
             ),
