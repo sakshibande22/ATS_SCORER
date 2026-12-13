@@ -20,11 +20,11 @@ logger = logging.getLogger("ats_resume_scorer")
 async def lifespan(app: FastAPI):
     logger.info("Starting ATS Resume Analyzer API...")
 
-    # Models are initialized only when the first analysis is requested.
+    # Lightweight mode: no local NLP models are loaded.
     app.state.nlp = None
     app.state.embedder = None
 
-    logger.info("API started. NLP models will load on demand.")
+    logger.info("API started in lightweight mode.")
 
     yield
 
@@ -55,7 +55,8 @@ app.include_router(router)
 async def root():
     return {
         "name": "ATS Resume Analyzer API",
-        "version": "2.0.0",
+        "version": APP_VERSION,
+        "mode": "lightweight",
         "endpoints": {
             "POST /api/v1/analyze-resume": "Analyze a resume",
             "GET /api/v1/history": "Get user history",
