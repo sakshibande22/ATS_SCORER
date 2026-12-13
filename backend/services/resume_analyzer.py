@@ -1,4 +1,4 @@
-validated
+
 unvalidated
 total
 validated_count
