@@ -147,7 +147,7 @@ async def analyze_resume(
     # Construct API response.
     try:
         response = AnalysisResponse(
-            ATS_score=result["ats_score"],
+            ats_score=result["ats_score"],
             component_scores=ComponentScores(
                 **result["component_scores"]
             ),
