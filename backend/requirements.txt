@@ -1,38 +1,27 @@
-# ATS Resume Scorer — combined backend + frontend dependencies.
-#
-# Install with:
-#     pip install -r requirements.txt
-#
-# After installing, download the spaCy model the backend uses at startup:
-#     python -m spacy download en_core_web_md
-#
-# WeasyPrint (used for PDF export) also needs system libraries on Linux:
-#     sudo dnf install -y cairo pango gdk-pixbuf2 libffi    # Fedora
-#     sudo apt install -y libcairo2 libpango-1.0-0 libpangoft2-1.0-0 libffi-dev  # Debian/Ubuntu
 
-# ── Backend: web framework ──
+# ATS Resume Scorer — lightweight backend dependencies
 
-
+# Web framework
 fastapi>=0.110,<1.0
 uvicorn>=0.27,<1.0
 pydantic>=2.6
 python-multipart>=0.0.9
 python-dotenv>=1.0
 
-spacy>=3.7,<4.0
-sentence-transformers>=2.5
-numpy>=1.26
+# Lightweight skill matching
 rapidfuzz>=3.6
 
+# Resume parsing
 pdfplumber>=0.11
 PyPDF2>=3.0
 python-docx>=1.1
 python-magic>=0.4.27
 
+# PDF reports
 jinja2>=3.1
 weasyprint>=60.0
 
+# API integrations
 httpx>=0.27
 groq>=0.13
 PyJWT[crypto]>=2.8
-
