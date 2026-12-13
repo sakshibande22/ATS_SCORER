@@ -11,6 +11,7 @@ from fastapi import (
     Request,
     UploadFile,
 )
+from fastapi.responses import Response
 
 from backend.api.auth import get_current_user
 from backend.models.schemas import (
@@ -19,21 +20,10 @@ from backend.models.schemas import (
     JDComparison,
     SkillValidationDetails,
 )
-from backend.services.model_loader import get_models
 
 logger = logging.getLogger("ats_resume_scorer")
 
 router = APIRouter(prefix="/api/v1", tags=["Analysis"])
-
-
-def _clean(text: str) -> str:
-    for prefix in (
-        "✅", "🌟", "❌", "⚠️", "📝",
-        "🔴", "🟡", "🟢", "🟠", "👍"
-    ):
-        text = text.lstrip(prefix)
-
-    return text.strip()
 
 
 @router.post("/analyze-resume", response_model=AnalysisResponse)
@@ -41,49 +31,55 @@ async def analyze_resume(
     request: Request,
     resume: UploadFile = File(
         ...,
-        description="Resume file — PDF or DOCX, max 5 MB"
+        description="Resume file — PDF or DOCX, max 5 MB",
     ),
     job_description: str = Form(
         "",
-        description="Job description text (optional)"
+        description="Job description text (optional)",
     ),
     user_id: str = Depends(get_current_user),
 ):
     warnings: List[str] = []
 
-    # Load NLP models when the first analysis request arrives.
-    try:
-        nlp, embedder = get_models(request.app)
-
-    except Exception:
-        logger.exception("NLP model initialization failed")
-
-        raise HTTPException(
-            status_code=503,
-            detail=(
-                "NLP models could not be initialized. "
-                "Please try again later."
-            ),
-        )
-
     # Parse uploaded resume.
     try:
         file_bytes = await resume.read()
+
+        if not file_bytes:
+            raise HTTPException(
+                status_code=400,
+                detail="Uploaded resume is empty.",
+            )
+
+        if len(file_bytes) > 5 * 1024 * 1024:
+            raise HTTPException(
+                status_code=413,
+                detail="Resume file exceeds the 5 MB limit.",
+            )
+
         filename = resume.filename or "resume"
 
-        from backend.services.resume_parser import (
-            parse_resume_file,
-        )
+        from backend.services.resume_parser import parse_resume_file
 
         resume_text, _metadata = parse_resume_file(
             file_bytes,
-            filename
+            filename,
         )
 
+        if not resume_text or not resume_text.strip():
+            raise HTTPException(
+                status_code=422,
+                detail="No readable text was found in the uploaded resume.",
+            )
+
         logger.info(
-            f"Parsed '{filename}': "
-            f"{len(resume_text)} chars extracted"
+            "Parsed '%s': %s characters extracted",
+            filename,
+            len(resume_text),
         )
+
+    except HTTPException:
+        raise
 
     except Exception as exc:
         logger.exception("File parsing failed")
@@ -93,16 +89,17 @@ async def analyze_resume(
             detail=f"Could not read or parse the resume: {exc}",
         )
 
-    # Run full resume analysis pipeline.
+    finally:
+        await resume.close()
+
+    # Run analysis without loading local spaCy or SentenceTransformer models.
     try:
-        from backend.services.resume_analyzer import (
-            analyze_full_resume,
-        )
+        from backend.services.resume_analyzer import analyze_full_resume
 
         result = analyze_full_resume(
             resume_text=resume_text,
-            nlp=nlp,
-            embedder=embedder,
+            nlp=None,
+            embedder=None,
             job_description=job_description,
         )
 
@@ -116,34 +113,21 @@ async def analyze_resume(
 
     # Extract JD comparison details.
     jd_comparison_result = None
+    jd_raw = result.get("jd_comparison")
 
-    if result.get("jd_comparison"):
+    if jd_raw:
         jd_comparison_result = JDComparison(
             match_percentage=round(
-                float(
-                    result["jd_comparison"].get(
-                        "match_percentage", 0.0
-                    )
-                ),
+                float(jd_raw.get("match_percentage", 0.0)),
                 1,
             ),
             semantic_similarity=round(
-                float(
-                    result["jd_comparison"].get(
-                        "semantic_similarity", 0.0
-                    )
-                ),
+                float(jd_raw.get("semantic_similarity", 0.0)),
                 3,
             ),
-            matched_keywords=result["jd_comparison"].get(
-                "matched_keywords", []
-            )[:20],
-            missing_keywords=result["jd_comparison"].get(
-                "missing_keywords", []
-            )[:15],
-            skills_gap=result["jd_comparison"].get(
-                "skills_gap", []
-            )[:10],
+            matched_keywords=jd_raw.get("matched_keywords", [])[:20],
+            missing_keywords=jd_raw.get("missing_keywords", [])[:15],
+            skills_gap=jd_raw.get("skills_gap", [])[:10],
         )
 
     # Extract detailed feedback.
@@ -161,29 +145,37 @@ async def analyze_resume(
     )
 
     # Construct API response.
-    response = AnalysisResponse(
-        ATS_score=result["ats_score"],
-        component_scores=ComponentScores(
-            **result["component_scores"]
-        ),
-        issues_summary=result["issues_summary"],
-        detailed_feedback=detailed_fb,
-        jd_match_analysis=jd_comparison_result,
-        skill_validation_details=skill_val_details,
+    try:
+        response = AnalysisResponse(
+            ATS_score=result["ats_score"],
+            component_scores=ComponentScores(
+                **result["component_scores"]
+            ),
+            issues_summary=result["issues_summary"],
+            detailed_feedback=detailed_fb,
+            jd_match_analysis=jd_comparison_result,
+            skill_validation_details=skill_val_details,
 
-        # Retro-compatibility fields.
-        ats_score=result["ats_score"],
-        keyword_match=(
-            jd_comparison_result.match_percentage
-            if jd_comparison_result
-            else 0.0
-        ),
-        missing_keywords=result.get("missing_keywords", []),
-        matched_keywords=result.get("matched_keywords", []),
-        skills=list(result.get("skills", [])[:20]),
-        jd_comparison=jd_comparison_result,
-        interpretation=result.get("interpretation", ""),
-    )
+            # Retro-compatibility fields.
+            keyword_match=(
+                jd_comparison_result.match_percentage
+                if jd_comparison_result
+                else 0.0
+            ),
+            missing_keywords=result.get("missing_keywords", []),
+            matched_keywords=result.get("matched_keywords", []),
+            skills=list(result.get("skills", [])[:20]),
+            jd_comparison=jd_comparison_result,
+            interpretation=result.get("interpretation", ""),
+        )
+
+    except Exception as exc:
+        logger.exception("API response construction failed")
+
+        raise HTTPException(
+            status_code=500,
+            detail=f"Could not construct analysis response: {exc}",
+        )
 
     # Save analysis history (non-blocking).
     try:
@@ -192,12 +184,13 @@ async def analyze_resume(
         await save_analysis(
             user_id,
             filename,
-            result
+            result,
         )
 
     except Exception as exc:
         logger.warning(
-            f"History save failed (non-blocking): {exc}"
+            "History save failed (non-blocking): %s",
+            exc,
         )
 
     return response
@@ -205,16 +198,14 @@ async def analyze_resume(
 
 @router.get("/health")
 async def health_check(request: Request):
-    """Check API status and whether NLP models are loaded."""
-
-    nlp_loaded = request.app.state.nlp is not None
-    embedder_loaded = request.app.state.embedder is not None
+    """Check API status without loading heavy NLP models."""
 
     return {
         "status": "healthy",
-        "nlp_loaded": nlp_loaded,
-        "embedder_loaded": embedder_loaded,
-        "models_loaded": nlp_loaded and embedder_loaded,
+        "nlp_loaded": False,
+        "embedder_loaded": False,
+        "models_loaded": False,
+        "analysis_mode": "lightweight",
     }
 
 
@@ -250,7 +241,7 @@ async def delete_history_entry(
     try:
         success = await delete_analysis(
             analysis_id,
-            user_id
+            user_id,
         )
 
         if not success:
@@ -283,7 +274,6 @@ async def generate_pdf(
 ):
     from backend.services.report_generator import generate_html_reports
     from backend.services.pdf_export import generate_combined_pdf
-    from fastapi.responses import Response
 
     try:
         html_docs = generate_html_reports(data.model_dump())
@@ -293,9 +283,7 @@ async def generate_pdf(
             content=pdf_bytes,
             media_type="application/pdf",
             headers={
-                "Content-Disposition": (
-                    "attachment; filename=ats_report.pdf"
-                )
+                "Content-Disposition": "attachment; filename=ats_report.pdf"
             },
         )
 
@@ -316,7 +304,6 @@ async def generate_history_pdf(
     from backend.database.supabase_db import get_user_history
     from backend.services.report_generator import generate_html_reports
     from backend.services.pdf_export import generate_combined_pdf
-    from fastapi.responses import Response
 
     try:
         history = await get_user_history(user_id)
