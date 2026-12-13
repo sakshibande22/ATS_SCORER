@@ -1,4 +1,3 @@
-
 unvalidated
 total
 validated_count
